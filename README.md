@@ -11,8 +11,6 @@ Hi, I'm a software engineer focused on backend development and cybersecurity.
 
 ## Security findings
 
-- [CVE-2026-76906](https://github.com/suitenumerique/docs/security/advisories/GHSA-p8v2-wjj3-3j9w) - 
-Unauthenticated Enumeration of Public Documents via Predictable Search Path on [Docs](https://github.com/suitenumerique/docs/) (+17k★).
+- [CVE-2026-76906](https://github.com/suitenumerique/docs/security/advisories/GHSA-p8v2-wjj3-3j9w) on [Docs](https://github.com/suitenumerique/docs/) (+17k★) - Unauthenticated Enumeration of Public Documents via Predictable Search Path.
 
-
-- [silverbullet #2236](https://github.com/silverbulletmd/silverbullet/pull/2236) - Path traversal that lets clients read and write files outside the space on [silverbullet](https://github.com/silverbulletmd/silverbullet) (+7k★). 
+- [silverbullet #2236](https://github.com/silverbulletmd/silverbullet/pull/2236) on [silverbullet](https://github.com/silverbulletmd/silverbullet) (+7k★) - Path traversal that lets clients read and write files outside the space. 

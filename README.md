@@ -2,8 +2,8 @@ Hi, I'm a software engineer focused on backend development and cybersecurity.
 
 ## 🦑 Open Source contributions
 
-- [Docs](https://github.com/suitenumerique/docs/pulls?q=is%3Apr+state%3Aclosed+author%3Amaboukerfa) - an open-source text editor developped by the French (DINUM) Government and German agovernment (ZenDiS).
-- [OntoPortal](https://github.com/ontoportal/) (i work here now) - a technology to build ontology repositories or semantic artefact catalogues
+- [Docs](https://github.com/suitenumerique/docs/pulls?q=is%3Apr+state%3Aclosed+author%3Amaboukerfa) - an open-source text editor developed by the French 🇫🇷 government and the German 🇩🇪 government.
+- [OntoPortal](https://github.com/ontoportal/) (I work here now) - a technology to build ontology repositories or semantic artefact catalogues
 
  
 - [AirTrail](https://github.com/johanohly/AirTrail) - A modern, open-source personal flight tracking system.

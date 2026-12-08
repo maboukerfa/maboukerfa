@@ -6,7 +6,7 @@ Hi, I'm a software engineer focused on backend development and cybersecurity.
 - [OntoPortal](https://github.com/ontoportal/) (I work here now) - a technology to build ontology repositories or semantic artefact catalogues
 
 - [fair_ontologies #267](https://github.com/oeg-upm/fair_ontologies/pull/267) - Add Docker containerization to FOOPS!, a Java/Spring Boot FAIR assessment tool for ontologies and vocabularies.
-- [AirTrail](https://github.com/johanohly/AirTrail) - A modern, open-source personal flight tracking system.
+- [AirTrail](https://github.com/johanohly/AirTrail) & [AirTrail MCP](https://github.com/maboukerfa/AirTrail_MCP_server) - A modern, open-source personal flight tracking system.
 
 
 ## Security findings
